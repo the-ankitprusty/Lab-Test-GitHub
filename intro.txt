@@ -1,3 +1,7 @@
 Hello, my name is Ankit Prusty.
 I am a B.Tech student in AI & ML.
 I am interested in technology and learning new skills.
+Skills:
+- Python
+- Basic Machine Learning
+- Problem Solving
